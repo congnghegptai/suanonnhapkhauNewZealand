@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="UTF-8">
+<base href="/tuyen-dungkd/">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thư tuyển dụng Lyna Pharmtech</title>
+<meta name="description" content="Lyna Pharmtech tuyển Quản lý kinh doanh khu vực và Cộng tác viên. Lương cơ bản, thưởng KPI, hoa hồng môi giới 2% trọn đời, đào tạo cấp chứng chỉ, HĐLĐ, BHXH, BHYT. Zalo 0962 688 613.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#1f7a3a;--gd:#0f4f24;--gl:#e8f4eb;--gr:#5f6870;--grl:#f2f4f3;--ink:#1c2b22;--gold:#e0a82e}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:#fff;color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.w{max-width:1180px;margin:0 auto;padding:0 18px}
+section{padding:64px 0}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.08;font-weight:900}
+h2{font-size:clamp(26px,3.8vw,40px);line-height:1.12;font-weight:800;color:var(--gd);margin-bottom:14px}
+h3{font-size:20px;font-weight:800;color:var(--gd);margin-bottom:8px}
+.lead{font-size:18px;color:var(--gr);max-width:760px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,#2e9a4b,#1a6e33);color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding:16px 28px;border-radius:999px;box-shadow:0 12px 26px rgba(31,122,58,.38),inset 0 1px 0 rgba(255,255,255,.35);transition:transform .15s}
+.cta:hover{transform:translateY(-2px)}
+.cta:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cta.o{background:#fff;color:var(--gd);box-shadow:none;border:2px solid var(--g)}
+.cta svg{width:22px;height:22px;flex:none}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.center{text-align:center}.center .lead{margin:0 auto}.center .row{justify-content:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* top */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e3e8e5}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:62px;gap:10px}
+.logo{font-weight:900;color:var(--gd);font-size:18px;line-height:1.1}
+.logo small{display:block;font-weight:600;font-size:12px;color:var(--gr)}
+.top .cta{padding:10px 18px;font-size:15px}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--gd) 0%,var(--g) 55%,#2f9a50 100%);color:#fff;padding:52px 0 64px}
+.hero .grid{display:grid;gap:34px;align-items:center}
+.pill{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:7px 16px;border-radius:999px;font-weight:700;font-size:14px;margin-bottom:16px}
+.hero p{font-size:19px;color:#e3f3e8;margin:16px 0 24px;max-width:600px}
+.hero .cta{background:linear-gradient(180deg,#fff,#eaf6ee);color:var(--gd);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.hero .cta.o{background:transparent;color:#fff;border-color:#fff}
+.hero ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-weight:600}
+.hero li::before{content:"✓ ";color:#b8f0c8}
+.hero .pic{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);border:4px solid rgba(255,255,255,.6)}
+.hero .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(min-width:900px){.hero .grid{grid-template-columns:1fr 1.05fr}}
+
+/* về công ty */
+.about .grid{display:grid;gap:30px;align-items:center}
+.about .pic{border-radius:22px;overflow:hidden;box-shadow:0 20px 40px rgba(15,79,36,.15)}
+.about .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.facts div{background:var(--gl);border-radius:16px;padding:16px}
+.facts b{display:block;font-size:26px;color:var(--g);font-weight:900;line-height:1.1}
+.facts span{font-size:14px;color:var(--gr)}
+@media(min-width:900px){.about .grid{grid-template-columns:1.05fr 1fr}}
+
+/* vị trí */
+.jobs{background:var(--grl)}
+.jobs .grid{display:grid;gap:22px;margin-top:28px}
+.job{background:#fff;border-radius:24px;padding:28px;box-shadow:0 10px 30px rgba(15,79,36,.08);display:flex;flex-direction:column}
+.job .tag{align-self:flex-start;background:var(--g);color:#fff;font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px;margin-bottom:12px}
+.job .tag.ctv{background:var(--gold);color:#3a2a00}
+.job h3{font-size:26px}
+.job ol,.job ul{padding-left:22px;margin:10px 0 0}
+.job li{margin-bottom:8px}
+.job .sub{font-weight:800;color:var(--gd);margin-top:18px}
+.job .cta{margin-top:auto;align-self:flex-start}
+.job .sp{height:22px}
+@media(min-width:900px){.jobs .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* thu nhập */
+.income{background:linear-gradient(160deg,var(--gd),var(--g));color:#fff}
+.income h2{color:#fff}
+.income .lead{color:#d5ecdc;margin-top:10px}
+.hl{color:#ffd54a;font-weight:800;font-size:18px;line-height:1.45;margin-top:6px;max-width:860px}
+.bars{margin-top:30px;display:grid;gap:18px;max-width:860px}
+.bar{display:grid;gap:6px}
+.bar .lbl{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700}
+.bar .lbl b{font-size:22px;color:#fff}
+.bar .track{background:rgba(255,255,255,.14);border-radius:999px;height:20px;overflow:hidden}
+.bar .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#b8f0c8,#fff)}
+.bar.gold .fill{background:linear-gradient(90deg,#f3c95c,var(--gold))}
+.inc-notes{display:grid;gap:12px;margin-top:30px}
+.inc-notes div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:16px 18px}
+.inc-notes b{color:#fff}
+@media(min-width:760px){.inc-notes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ctvh{color:#fff;font-size:22px;margin-top:40px}
+.ctvt table{min-width:620px}
+.ctvt td:nth-child(8),.ctvt td:last-child{background:none}
+.ctvt td:nth-child(4){background:var(--gl);font-weight:800}
+.ctvt td:nth-child(5){font-weight:900;color:var(--g);background:#fff4d6}
+.ctvt td:nth-child(2){text-align:center;font-weight:400}
+.ctvt td:first-child{font-weight:700}
+.bar small{font-weight:400;color:#cfe6d6;font-size:14px}
+.tbl{overflow-x:auto;margin-top:30px;background:#fff;border-radius:18px;box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.tbl table{border-collapse:collapse;width:100%;min-width:860px;color:var(--ink);font-size:15px}
+.tbl th{background:var(--gold);color:#3a2a00;font-weight:800;padding:12px 10px;text-align:center;line-height:1.3}
+.tbl td{padding:12px 10px;text-align:center;border-top:1px solid #e3e8e5;white-space:nowrap}
+.tbl td:nth-child(2){font-weight:700;text-align:left}
+.tbl td:nth-child(8){background:var(--gl);font-weight:700}
+.tbl td:nth-child(9){font-weight:900;color:var(--g)}
+.tbl td:last-child{background:#fff4d6;font-weight:800}
+.tbl tr:nth-child(4) td,.tbl tr:nth-child(5) td{background-color:#f6fbf7}
+.income .cta{background:linear-gradient(180deg,#fff,#eaf6ee);color:var(--gd);margin-top:30px}
+.small{font-size:14px;color:#cfe6d6;margin-top:14px}
+
+/* quyền lợi */
+.perks .grid{display:grid;gap:16px;margin-top:26px}
+.perk{background:#fff;border:1px solid #e3e8e5;border-radius:20px;padding:22px;box-shadow:0 6px 20px rgba(15,79,36,.05)}
+.perk .ic{width:46px;height:46px;border-radius:14px;background:var(--gl);color:var(--g);display:grid;place-items:center;margin-bottom:12px}
+.perk .ic svg{width:26px;height:26px}
+.perk p{color:var(--gr)}
+@media(min-width:640px){.perks .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.perks .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* đội ngũ */
+.team{background:var(--grl)}
+.team .grid{display:grid;gap:18px;margin-top:26px}
+.p{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(15,79,36,.08)}
+.p img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top}
+.p div{padding:18px 20px}
+.p p{color:var(--gr);font-size:16px}
+@media(min-width:760px){.team .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* sản phẩm */
+.prod .grid{display:grid;gap:30px;align-items:center}
+.prod .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.prod .pics img{border-radius:18px;width:100%;aspect-ratio:1;object-fit:cover;box-shadow:0 12px 26px rgba(15,79,36,.12)}
+.prod ul{list-style:none;margin-top:16px;display:grid;gap:10px}
+.prod li{padding-left:30px;position:relative}
+.prod li::before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:13px;display:grid;place-items:center;font-weight:800;margin-top:3px}
+@media(min-width:900px){.prod .grid{grid-template-columns:1fr 1fr}}
+
+/* album */
+.album{background:#fff}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:24px;padding-bottom:8px}
+.car figure{flex:0 0 86%;scroll-snap-align:start;border-radius:20px;overflow:hidden;background:var(--gl);box-shadow:0 10px 26px rgba(15,79,36,.1)}
+.car img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.car figcaption{padding:12px 16px;font-weight:700;color:var(--gd)}
+@media(min-width:760px){.car figure{flex-basis:46%}}
+@media(min-width:1100px){.car figure{flex-basis:32%}}
+.nav{justify-content:center;margin-top:16px}
+.nav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--g);background:#fff;color:var(--g);font-size:26px;cursor:pointer}
+.nav button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.fly{background:var(--grl)}
+.src{display:grid;gap:8px;margin-top:16px}
+.src a{color:var(--g);font-weight:700;text-decoration:underline;overflow-wrap:anywhere}
+.fgrid{display:grid;gap:16px;margin-top:24px}
+.fgrid img{width:100%;border-radius:18px;box-shadow:0 12px 28px rgba(15,79,36,.12)}
+@media(min-width:760px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* hồ sơ */
+.docs{background:var(--gl)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.gal button{border:0;background:#fff;border-radius:16px;overflow:hidden;cursor:zoom-in;text-align:left;font:inherit;color:inherit;box-shadow:0 6px 18px rgba(15,79,36,.08)}
+.gal button:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.gal span{display:block;padding:10px 12px;font-weight:700;font-size:15px;color:var(--gd)}
+@media(min-width:760px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.lb{position:fixed;inset:0;background:rgba(10,25,15,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:90vh;border-radius:10px}
+.lb button{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;font-size:24px;cursor:pointer}
+
+/* quy trình */
+.steps{display:grid;gap:14px;margin-top:28px}
+.step{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #e3e8e5;border-radius:18px;padding:18px 20px}
+.step i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font-style:normal;font-weight:900;font-size:20px;display:grid;place-items:center}
+.step p{color:var(--gr)}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.step{flex-direction:column}}
+
+/* FAQ */
+.faq{background:var(--grl)}
+.faq details{background:#fff;border-radius:16px;padding:0 20px;margin-top:12px;box-shadow:0 4px 14px rgba(15,79,36,.05)}
+.faq summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;color:var(--gd);display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--g)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding-bottom:18px;color:var(--gr)}
+
+/* CTA cuối */
+.final{background:linear-gradient(160deg,rgba(15,79,36,.92),rgba(31,122,58,.86)),url(img/hero-giadinh.jpg) center/cover;color:#fff}
+.final h2{color:#fff}
+.final .lead{color:#d5ecdc}
+.final .cta{background:linear-gradient(180deg,#fff,#eaf6ee);color:var(--gd)}
+.final .cta.o{background:transparent;color:#fff;border-color:#fff}
+.final .row{margin-top:26px}
+
+footer{background:#2b3530;color:#c9d1cc;font-size:14px;padding:26px 0 90px}
+footer b{color:#fff}
+@media(min-width:900px){footer{padding-bottom:26px}}
+
+/* nổi */
+.fz{position:fixed;right:16px;bottom:86px;z-index:30;width:60px;height:60px;border-radius:50%;background:#0068ff;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,104,255,.45);text-decoration:none;font-weight:900;font-size:15px}
+.bb{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;background:#fff;border-top:1px solid #e3e8e5;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.bb a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 8px;font-weight:800;text-decoration:none;color:var(--gd);font-size:16px}
+.bb a.z{background:linear-gradient(180deg,#2e9a4b,#1a6e33);color:#fff}
+@media(min-width:900px){.bb{display:none}.fz{bottom:24px}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="w">
+  <div class="logo">LYNA PHARMTECH<small>Thư tuyển dụng · Caring more</small></div>
+  <a class="cta" href="https://zalo.me/0962688613">Ứng tuyển qua Zalo</a>
+</div></div>
+
+<section class="hero"><div class="w grid">
+  <div>
+    <span class="pill">Thư tuyển dụng · Lyna Pharmtech</span>
+    <h1>Thư Tuyển Quản lý kinh doanh KV và CTV</h1>
+    <p>Lyna Pharmtech tại HCM phân phối Sữa non nhập khẩu NewZealand. Lương cơ bản, thưởng tháng, quý, năm, và hoa hồng môi giới 2% có hợp đồng quyền lợi cụ thể. Được đào tạo bài bản và cấp chứng chỉ ngành theo quy định nhà nước.</p>
+    <div class="row">
+      <a class="cta" href="https://zalo.me/0962688613"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6 2 10.9c0 2.8 1.5 5.3 3.8 6.9L5 22l4.3-2.4c.9.2 1.8.3 2.7.3 5.5 0 10-4 10-8.9S17.5 2 12 2z"></path></svg>Nhận bảng thu nhập chi tiết</a>
+      <a class="cta o" href="tel:0962688613">Gọi 0962 688 613</a>
+    </div>
+    <ul><li>Hợp đồng lao động</li><li>BHXH, BHYT đầy đủ</li><li>Không đa cấp, không ép mua hàng</li></ul>
+  </div>
+  <div class="pic"><img src="img/tru-so.jpg" alt="Trụ sở Công ty TNHH Công nghệ Dược phẩm Lyna"></div>
+</div></section>
+
+<section class="about"><div class="w grid">
+  <div class="pic"><img src="img/bld.jpg" alt="Lyna Pharmtech ký kết hợp tác với đối tác New Zealand"></div>
+  <div>
+    <h2>Bạn sẽ làm việc cùng ai?</h2>
+    <p class="lead">Lyna Pharmtech là doanh nghiệp nghiên cứu ngành dược, nhập khẩu và phân phối theo kênh truyền thống, có chi nhánh tại Na Uy, NewZealand và Đan Mạch. Từ năm 2021, công ty nhập khẩu độc quyền thương hiệu Sữa non nhập khẩu New Zealand Ultra Colostrum và đang mở rộng đội ngũ kinh doanh trên toàn quốc.</p>
+    <div class="facts">
+      <div><b>3</b><span>chi nhánh: Na Uy, New Zealand, Đan Mạch</span></div>
+      <div><b>2021</b><span>nhập khẩu độc quyền sữa non New Zealand</span></div>
+      <div><b>2%</b><span>hoa hồng môi giới mỗi tháng, có hợp đồng</span></div>
+      <div><b>BHXH</b><span>hợp đồng lao động, BHXH, BHYT đầy đủ</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="album"><div class="w">
+  <h2>Hình ảnh Lyna Pharmtech</h2>
+  <p class="lead">Trụ sở, đối tác New Zealand, nhà máy và các hoạt động của công ty.</p>
+  <div class="car" id="car">
+    <figure><img src="img/nhamay.jpg" alt="Nhà máy sản xuất tại New Zealand"><figcaption>Nhà máy sản xuất tại New Zealand</figcaption></figure>
+    <figure><img src="img/lyna-google.jpg" alt="Lyna Pharmtech"><figcaption>Thông tin Lyna trên Google</figcaption></figure>
+    <figure><img src="img/tru-so.jpg" alt="Trụ sở Lyna Pharmtech"><figcaption>Trụ sở Lyna Pharmtech</figcaption></figure>
+    <figure><img src="img/hoi.jpg" alt="Ra mắt Liên chi hội Dinh dưỡng và Sức khỏe Lyna"><figcaption>Ra mắt Liên chi hội Dinh dưỡng và Sức khỏe Lyna</figcaption></figure>
+    <figure><img src="img/ra-mat-all-green.jpg" alt="Ký kết hợp tác với đối tác New Zealand"><figcaption>Buổi ra mắt &amp; hợp tác với đối tác New Zealand</figcaption></figure>
+    <figure><img src="img/youtube-lyna.jpg" alt="Kênh YouTube Lyna Pharmtech: buổi đào tạo, sự kiện ra mắt"><figcaption>Buổi đào tạo và sự kiện ra mắt trên kênh YouTube</figcaption></figure>
+    <figure><img src="img/ra-mat-chi-hoi.jpg" alt="Lyna Pharmtech tại hội nghị dinh dưỡng, lễ kết nạp Liên chi hội"><figcaption>Hội nghị dinh dưỡng, lễ kết nạp Liên chi hội</figcaption></figure>
+    <figure><img src="img/youtube-3.jpg" alt="Dược sĩ Lê Thị Oanh tại Hội nghị Dinh dưỡng TP. Hồ Chí Minh"><figcaption>DS. Lê Thị Oanh tại Hội nghị Dinh dưỡng TP.HCM</figcaption></figure>
+    <figure><img src="img/le-ra-mat-lien-chi-hoi.jpg" alt="Dinh dưỡng vàng cho cả gia đình"><figcaption>LỄ RA MẮT Dinh dưỡng vàng cho cả gia đình</figcaption></figure>
+  </div>
+  <div class="row nav"><button id="prv" aria-label="Ảnh trước">‹</button><button id="nxt" aria-label="Ảnh sau">›</button></div>
+</div></section>
+
+<section class="jobs" id="vi-tri"><div class="w">
+  <h2>Hai vị trí đang tuyển</h2>
+  <p class="lead">Chọn vị trí phù hợp với thời gian và mục tiêu của bạn. Cả hai đều được công ty đào tạo, cấp tài liệu và hỗ trợ kênh bán hàng.</p>
+  <div class="grid">
+    <div class="job">
+      <span class="tag">Toàn thời gian</span>
+      <h3>Quản lý kinh doanh khu vực</h3>
+      <p>Học qua lớp đào tạo và nhận chứng chỉ ngành đúng quy định nhà nước.</p>
+      <p class="sub">Công việc</p>
+      <ol>
+        <li>Tuyển dụng, đào tạo và hỗ trợ cộng tác viên bán hàng. Nguồn cộng tác viên do bạn tuyển, hoặc công ty có cơ chế tuyển giúp.</li>
+        <li>Phát triển kênh GT, cửa hàng, nhà thuốc, bán trực tiếp, Affiliate và thương mại điện tử.</li>
+        <li>Môi giới cho các doanh nghiệp khác với cơ chế đặc biệt 2% mỗi tháng, có hợp đồng.</li>
+      </ol>
+      <p class="sub">Thu nhập</p>
+      <ul>
+        <li>Doanh số nhóm 50 triệu: khoảng <b>7,95 triệu/tháng</b>; 100 triệu: khoảng <b>16,7 triệu/tháng</b>.</li>
+        <li>Doanh số nhóm 200 triệu: thu nhập khoảng <b>33,9 triệu/tháng</b>.</li>
+        <li>Doanh số nhóm 500 triệu: thu nhập khoảng <b>87,2 triệu/tháng</b>.</li>
+        <li>Chưa tính phần trăm bán lẻ từng sản phẩm.</li>
+      </ul>
+      <div class="sp"></div>
+      <a class="cta" href="https://zalo.me/0962688613">Ứng tuyển Quản lý khu vực</a>
+    </div>
+    <div class="job">
+      <span class="tag ctv">Linh hoạt thời gian</span>
+      <h3>Cộng tác viên</h3>
+      <p>Tham gia các buổi học online cùng Dược sĩ, Tiến sĩ của công ty.</p>
+      <p class="sub">Công việc</p>
+      <ol>
+        <li>Bán lẻ, chăm sóc khách hàng, tư vấn và bán trọn bộ combo theo chương trình khuyến mãi.</li>
+        <li>Bán hàng hoặc giới thiệu CTV khác cho công ty.</li>
+        <li>Môi giới cho các doanh nghiệp khác với cơ chế đặc biệt 2% mỗi tháng, có hợp đồng.</li>
+      </ol>
+      <p class="sub">Công ty hỗ trợ</p>
+      <ul>
+        <li>Landing page bán hàng riêng cho từng cộng tác viên.</li>
+        <li>Kênh bán hàng và bộ tài liệu tư vấn sẵn có.</li>
+        <li>Hưởng phần trăm bán lẻ riêng trên từng sản phẩm.</li>
+      </ul>
+      <div class="sp"></div>
+      <a class="cta" href="https://zalo.me/0962688613">Đăng ký làm Cộng tác viên</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="income" id="thu-nhap"><div class="w">
+  <h2>Thu nhập tăng theo doanh số nhóm</h2>
+  <p class="hl">ĐÂY LÀ THU NHẬP LƯƠNG &amp; THƯỞNG<br>CHƯA TÍNH SỐ BÁN LẺ TỪNG SẢN PHẨM. Quản lý, CTV có bán lẻ hưởng % riêng.</p>
+  <p class="hl">ĐÂY LÀ BẢNG MÔ PHỎNG HIỆU SUẤT, SỐ LIỆU THỰC TẾ QUYẾT ĐỊNH THU NHẬP CỦA CTV</p>
+  <p class="lead">Quản lý nhóm kinh doanh, gồm lương cơ bản, hiệu suất, thưởng tháng, quý, năm.</p>
+  <div class="bars">
+    <div class="bar"><div class="lbl"><span>Doanh số min 50 triệu <small>(mức ≥ 50 – 100 triệu)</small></span><b>7,95 triệu</b></div><div class="track"><div class="fill" style="width:9.1%"></div></div></div>
+    <div class="bar"><div class="lbl"><span>Doanh số min 100 triệu <small>(mức ≥ 100 – 200 triệu)</small></span><b>16,7 triệu</b></div><div class="track"><div class="fill" style="width:19.2%"></div></div></div>
+    <div class="bar"><div class="lbl"><span>Doanh số min 200 triệu <small>(mức ≥ 200 – 300 triệu)</small></span><b>33,9 triệu</b></div><div class="track"><div class="fill" style="width:38.9%"></div></div></div>
+    <div class="bar gold"><div class="lbl"><span>Doanh số min 500 triệu <small>(mức ≥ 500 triệu)</small></span><b>87,2 triệu</b></div><div class="track"><div class="fill" style="width:100.0%"></div></div></div>
+  </div>
+  <h3 class="ctvh">Mỗi CTV chỉ cần bán hoặc tiêu dùng 3 – 6 lon/tháng, Đủ số người là đạt KPI</h3>
+  <div class="tbl ctvt">
+    <table>
+      <thead><tr><th>Mốc KPI nhóm/tháng</th><th>Số lon cả nhóm</th><th>Số CTV cần tuyển (bán 3 → 6 lon/người)</th><th>Số CTV cụ thể (4 lon/người)</th><th>Thu nhập Quản lý/tháng</th></tr></thead>
+      <tbody>
+      <tr><td>50 triệu</td><td>41 lon</td><td>chuẩn bị 7 – 14 người</td><td>9 CTV</td><td>7,95 triệu</td></tr>
+      <tr><td>100 triệu</td><td>79 lon</td><td>chuẩn bị 14 – 27 người</td><td>19 CTV</td><td>16,7 triệu</td></tr>
+      <tr><td>200 triệu</td><td>156 lon</td><td>chuẩn bị 27 – 53 người</td><td>41 CTV</td><td>33,9 triệu</td></tr>
+      <tr><td>500 triệu</td><td>391 lon</td><td>chuẩn bị 66 – 131 người</td><td>97 CTV</td><td>87,2 triệu</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small">Tính theo giá 1.280.000đ/lon. Ví dụ: 40 CTV, mỗi người bán 4 lon là nhóm đạt 200 triệu.</p>
+  <div class="inc-notes">
+    <div><b>Cộng thêm THU NHẬP BÁN LẺ.&nbsp;</b>Quản lý và CTV nếu có bán lẻ . Thì&nbsp; hưởng phần TIỀN LỜI riêng.</div>
+    <div><b>Chưa đạt KPI vẫn có thu nhập.</b>&nbsp;CTV vẫn nhận phần trăm hiệu suất từ khoảng 3 triệu đến 6 triệu.</div>
+    <div><b>Hoa hồng môi giới 2%.</b> Hưởng phần trăm riêng&nbsp; và có hợp đồng môi giới cho doanh nghiệp khác.</div>
+  </div>
+  <a class="cta" href="https://zalo.me/0962688613"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6 2 10.9c0 2.8 1.5 5.3 3.8 6.9L5 22l4.3-2.4c.9.2 1.8.3 2.7.3 5.5 0 10-4 10-8.9S17.5 2 12 2z"></path></svg>Nhắn Zalo để được tư vấn lộ trình thu nhập</a>
+  <p class="small">Thu nhập thực tế phụ thuộc doanh số đạt được.</p>
+</div></section>
+
+<section class="perks"><div class="w">
+  <h2>Quyền lợi khi gia nhập Lyna</h2>
+  <div class="grid">
+    <div class="perk"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="13" rx="2"></rect><circle cx="12" cy="12.5" r="3"></circle></svg></div><h3>Lương cơ bản và thưởng KPI</h3><p>Thưởng tháng, quý, năm khi đạt KPI. Chưa đạt vẫn có phần trăm hiệu suất từ khoảng 6 đến 15 triệu.</p></div>
+    <div class="perk"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"></path><path d="M9 12l2 2 4-4"></path></svg></div><h3>Hợp đồng, BHXH, BHYT</h3><p>Ký hợp đồng lao động, đóng BHXH và BHYT theo quy định nhà nước.</p></div>
+    <div class="perk"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8l10-5 10 5-10 5z"></path><path d="M6 10v5c3 2.5 9 2.5 12 0v-5"></path></svg></div><h3>Đào tạo và chứng chỉ</h3><p>Học đào tạo, cấp chứng chỉ tiêu chuẩn nhà nước. Học online cùng Dược sĩ, Tiến sĩ của công ty.</p></div>
+    <div class="perk"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M12 4v16"></path><circle cx="12" cy="12" r="9"></circle></svg></div><h3>Hoa hồng môi giới 2%</h3><p>Giới thiệu doanh nghiệp khác, Giới thiệu CTV, Trưởng nhóm cho CTY, hưởng 2% mỗi tháng</p></div>
+    <div class="perk"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"></rect><path d="M3 9h18M8 21h8"></path></svg></div><h3>Landing page và tài liệu riêng</h3><p>Công ty hỗ trợ landing page, kênh bán hàng và bộ tài liệu tư vấn.</p></div>
+    <div class="perk"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0z"></path><path d="M8 12h8"></path></svg></div><h3>Không đa cấp, không ép mua hàng</h3><p>Bạn tập trung tư vấn và bán hàng. Công ty không kinh doanh đa cấp và không ép mua hàng.</p></div>
+  </div>
+</div></section>
+
+<section class="team"><div class="w">
+  <h2>Ban Lãnh Đạo là đội ngũ chuyên môn ngành</h2>
+  <p class="lead">Bạn được đào tạo trực tiếp bởi những người có nhiều năm trong ngành dược và chăm sóc sức khỏe.</p>
+  <div class="grid">
+    <div class="p"><img src="img/ts-luu-hoang-anh.jpg" alt="Tiến sĩ Lưu Hoàng Anh"><div><h3>TS. Lưu Hoàng Anh</h3><p>Tổng giám đốc Lyna Pharmtech. Hơn 30 năm kinh nghiệm vận hành tại các tập đoàn chăm sóc sức khỏe Abbott, Johnson &amp; Johnson và Fresenius Kabi.</p></div></div>
+    <div class="p"><img src="img/ds-le-oanh.jpg" alt="Dược sĩ Lê Oanh"><div><h3>DS. Lê Oanh</h3><p>Dược sĩ lâm sàng, nguyên Phó khoa Dược Bệnh viện Nhân dân 115, 24 năm kinh nghiệm trong ngành dược bệnh viện.</p></div></div>
+    <div class="p"><img src="img/nhamay.jpg" alt="Nhà máy sản xuất tại New Zealand"><div><h3>Đối tác New Zealand</h3><p>Sản phẩm được sản xuất tại New Zealand và nhập khẩu chính ngạch về Việt Nam qua Lyna Pharmtech.</p></div></div>
+  </div>
+</div></section>
+
+<section class="prod"><div class="w grid">
+  <div>
+    <h2>Sản phẩm bạn sẽ tư vấn</h2>
+    <p class="lead">Sữa non nhập khẩu New Zealand Ultra Colostrum, hương vani, lon 400g. Sản phẩm dễ giới thiệu vì cả gia đình đều dùng được.</p>
+    <ul>
+      <li>301mg kháng thể IgG từ sữa non bò New Zealand mỗi ly</li>
+      <li>1000mg canxi, chất xơ inulin, 12 vitamin và 5 khoáng chất</li>
+      <li>Phù hợp trẻ từ 3 tuổi, người trưởng thành và người lớn tuổi</li>
+      <li>CTY XUẤT HÓA ĐƠN HỢP PHÁP và Giao miễn phí tận nhà, đổi trả trong 3 ngày</li>
+    </ul>
+  </div>
+  <div class="pics">
+    <img src="img/sp-vang.jpg" alt="Lon sữa non Ultra Colostrum nhập khẩu New Zealand">
+    <img src="img/sp-3giatri.jpg" alt="Ba giá trị của sữa non Ultra Colostrum">
+    <img src="img/sp-phongthu.jpg" alt="Sữa non Ultra Colostrum góp phần hỗ trợ sức đề kháng">
+    <img src="img/sp-thuankhiet.jpg" alt="Sữa non thuần khiết từ New Zealand">
+    <img src="img/nuoi-duong-mien-dich.jpg" alt="Nuôi dưỡng hệ miễn dịch">
+    <img src="img/nhan-sau.jpg" alt="Thông tin trên nhãn sau lon sữa non">
+  </div>
+</div></section>
+
+<section class="fly"><div class="w">
+  <h2>Hình ảnh và các chiến lược</h2>
+  <p class="lead">Các hoạt động kết hợp với cơ quan ban ngành, Họp báo ra mắt, Họp các chi hội, các hoạt động chiến lược kinh doanh, các buổi đào tạo của Dược Sĩ, Tiến Sĩ...</p>
+  <div class="src"><a href="https://tuoitre.vn/lyna-pharmtech-ky-hop-tac-chien-luoc-cung-all-green-limited-20221130154031871.htm" target="_blank" rel="noopener">Báo Tuổi Trẻ: Lyna Pharmtech ký hợp tác chiến lược</a><a href="https://vnexpress.net/lyna-pharmtech-ky-hop-tac-chien-luoc-voi-cong-ty-all-green-limited-4545371.html" target="_blank" rel="noopener">VnExpress: Lyna Pharmtech ký hợp tác chiến lược</a><a href="https://suckhoecongdongonline.vn/lien-chi-hoi-dinh-duong-va-suc-khoe-lyna-thap-lua-hanh-trinh-cham-soc-suc-khoe-cong-dong" target="_blank" rel="noopener">Sức Khỏe Cộng Đồng: Liên chi hội Dinh dưỡng và Sức khỏe Lyna</a></div>
+  <div class="fgrid">
+    <img src="img/bao-skcd-hoat-dong.jpg" alt="Lyna Pharmtech trình bày các hoạt động giáo dục sức khỏe cộng đồng">
+    <img src="img/bao-vnexpress-ra-mat.jpg" alt="Lễ ra mắt All Green Limited và Lyna Pharmtech trên VnExpress">
+    <img src="img/bao-skcd-le-ra-mat.jpg" alt="Lễ ra mắt Liên chi hội Dinh dưỡng và Sức khỏe Lyna">
+    <img src="img/bao-tuoitre-ky-ket.jpg" alt="Lyna Pharmtech ký hợp tác chiến lược trên báo Tuổi Trẻ">
+  </div>
+</div></section>
+
+<section class="docs"><div class="w">
+  <h2>Hồ sơ pháp lý minh bạch</h2>
+  <p class="lead">Sản phẩm đã được công bố và lưu hành hợp pháp tại Việt Nam. Bấm vào ảnh để xem rõ.</p>
+  <div class="gal">
+    <button data-src="img/cong-bo.jpg"><img src="img/cong-bo.jpg" alt="Giấy công bố sản phẩm"><span>Công bố sản phẩm</span></button>
+    <button data-src="img/kiem-nghiem-1.jpg"><img src="img/kiem-nghiem-1.jpg" alt="Phiếu kiểm nghiệm"><span>Phiếu kiểm nghiệm</span></button>
+    <button data-src="img/lanh-su.jpg"><img src="img/lanh-su.jpg" alt="Hợp pháp hóa lãnh sự"><span>Hợp pháp hóa lãnh sự</span></button>
+    <button data-src="img/kiem-nghiem-2.jpg"><img src="img/kiem-nghiem-2.jpg" alt="Phiếu kiểm nghiệm 2"><span>Phiếu kiểm nghiệm 2</span></button>
+    <button data-src="img/cn-ht.jpg"><img src="img/cn-ht.jpg" alt="Chứng nhận tỉ lệ hấp thu Feifan Test"><span>Tỉ lệ hấp thu 92,66%</span></button>
+    <button data-src="img/cn-md.jpg"><img src="img/cn-md.jpg" alt="Chứng nhận thử nghiệm miễn dịch Feifan Test"><span>Thử nghiệm miễn dịch</span></button>
+    <button data-src="img/cn-xuong.jpg"><img src="img/cn-xuong.jpg" alt="Báo cáo thử nghiệm mật độ xương Feifan Test"><span>Thử nghiệm mật độ xương</span></button>
+    <button data-src="img/hoi.jpg"><img src="img/hoi.jpg" alt="Ra mắt Liên chi hội Dinh dưỡng và Sức khỏe Lyna"><span>Liên chi hội Dinh dưỡng và Sức khỏe Lyna</span></button>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>Ứng tuyển chỉ với 4 bước</h2>
+  <div class="steps">
+    <div class="step"><i>1</i><div><h3>Nhắn Zalo</h3><p>Nhắn 0962 688 613, cho biết vị trí bạn quan tâm và khu vực sinh sống.</p></div></div>
+    <div class="step"><i>2</i><div><h3>Nhận bảng thu nhập</h3><p>Công ty gửi bảng thu nhập chi tiết và giải đáp mọi câu hỏi.</p></div></div>
+    <div class="step"><i>3</i><div><h3>Học đào tạo</h3><p>Tham gia lớp đào tạo, nhận chứng chỉ ngành theo tiêu chuẩn nhà nước.</p></div></div>
+    <div class="step"><i>4</i><div><h3>Bắt đầu kinh doanh</h3><p>Ký hợp đồng, nhận landing page, tài liệu và bắt đầu bán hàng.</p></div></div>
+  </div>
+</div></section>
+
+<section class="faq"><div class="w">
+  <h2>Câu hỏi thường gặp</h2>
+  <details><summary>Tôi chưa có kinh nghiệm bán hàng có tham gia được không?</summary><p>Được. Công ty đào tạo từ đầu, có lớp học online với Dược sĩ, Tiến sĩ và cấp chứng chỉ ngành theo quy định nhà nước.</p></details>
+  <details><summary>Làm cộng tác viên có phải mua hàng trước không?</summary><p>Không. Lyna Pharmtech không kinh doanh đa cấp và không ép mua hàng. Bạn tư vấn và bán hàng, hưởng phần trăm trên từng sản phẩm bán ra.</p></details>
+  <details><summary>Chưa đạt KPI thì thu nhập thế nào?</summary><p>Bạn vẫn có phần trăm hiệu suất từ khoảng 6 triệu đến 15 triệu, ngoài phần trăm bán lẻ.</p></details>
+  <details><summary>Cơ chế môi giới 2% trọn đời là gì?</summary><p>Khi bạn giới thiệu và môi giới thành công cho các doanh nghiệp khác, bạn ký hợp đồng môi giới và hưởng 2% trọn đời theo hợp đồng.</p></details>
+  <details><summary>Quản lý khu vực tự tuyển cộng tác viên hay công ty tuyển?</summary><p>Cả hai. Bạn có thể tự tuyển, hoặc công ty có cơ chế tuyển cộng tác viên cho bạn.</p></details>
+  <details><summary>Có hợp đồng và bảo hiểm không?</summary><p>Có. Ký hợp đồng lao động, đóng BHXH và BHYT theo quy định nhà nước.</p></details>
+</div></section>
+
+<section class="final center"><div class="w">
+  <h2>Cùng Lyna Pharmtech phát triển sự nghiệp trong ngành dược &amp; chăm sóc sức khỏe</h2>
+  <p class="lead">Nhắn tin ngay để nhận bảng thu nhập chi tiết cho vị trí Quản lý kinh doanh khu vực hoặc Cộng tác viên.</p>
+  <div class="row">
+    <a class="cta" href="https://zalo.me/0962688613"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6 2 10.9c0 2.8 1.5 5.3 3.8 6.9L5 22l4.3-2.4c.9.2 1.8.3 2.7.3 5.5 0 10-4 10-8.9S17.5 2 12 2z"/></svg>Ứng tuyển qua Zalo</a>
+    <a class="cta o" href="tel:0962688613">Gọi 0962 688 613</a>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <p><b>Công ty TNHH Công nghệ Dược phẩm Lyna (Lyna Pharmtech)</b></p>
+  <p>64 Trương Định, Phường Xuân Hòa, TP. Hồ Chí Minh · MST 0316738717</p>
+  <p>Zalo / Hotline tuyển dụng: 0962 688 613</p>
+</div></footer>
+
+<a class="fz" href="https://zalo.me/0962688613" aria-label="Nhắn Zalo">Zalo</a>
+<div class="bb"><a href="tel:0962688613">Gọi ngay</a><a class="z" href="https://zalo.me/0962688613">Ứng tuyển Zalo</a></div>
+<div class="lb" id="lb" role="dialog" aria-label="Xem ảnh"><button id="lbx" aria-label="Đóng">×</button><img id="lbi" alt=""></div>
+
+<script>
+{
+const lb=document.getElementById('lb'),li=document.getElementById('lbi');
+document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.src;li.alt=b.querySelector('img').alt;lb.classList.add('on')}));
+const close=()=>lb.classList.remove('on');
+document.getElementById('lbx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const car=document.getElementById('car'),step=d=>{const f=car.querySelector('figure');car.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
+document.getElementById('prv').addEventListener('click',()=>step(-1));
+document.getElementById('nxt').addEventListener('click',()=>step(1));
+car.tabIndex=0;car.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+}
+</script>
+</body></html>
